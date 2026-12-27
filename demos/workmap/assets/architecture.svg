@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, system-ui, sans-serif">
+  <rect width="960" height="540" fill="#f7f7f4"/>
+  <rect x="24" y="24" width="912" height="492" rx="14" fill="#ffffff" stroke="#e2e2dd" stroke-width="1.5"/>
+  <text x="52" y="64" font-size="22" font-weight="600" fill="#1b1c1c">Beacon Knowledge Bridge — Architecture</text>
+  <text x="52" y="88" font-size="13" fill="#5d605f">Synthetic release sprint v0.4.0 · On-premise zone-isolated retrieval &amp; MCP server</text>
+
+  <!-- Boxes -->
+  <rect x="56" y="138" width="176" height="106" rx="10" fill="#e6effd" stroke="#1a5fd0" stroke-width="1.5"/>
+  <text x="144" y="176" text-anchor="middle" font-size="14" font-weight="600" fill="#1b1c1c">Client Assistants</text>
+  <text x="144" y="198" text-anchor="middle" font-size="12" fill="#5d605f">IDE / Internal Chat</text>
+  <text x="144" y="216" text-anchor="middle" font-size="11" fill="#1a5fd0">JSON-RPC over stdio/HTTP</text>
+
+  <rect x="296" y="138" width="188" height="106" rx="10" fill="#f2f2ef" stroke="#1b1c1c" stroke-width="1.5"/>
+  <text x="390" y="176" text-anchor="middle" font-size="14" font-weight="600" fill="#1b1c1c">MCP Gateway</text>
+  <text x="390" y="198" text-anchor="middle" font-size="12" fill="#5d605f">search_kb · list_resources</text>
+  <text x="390" y="216" text-anchor="middle" font-size="11" fill="#5d605f">JWT + zone scope + limit&lt;=50</text>
+
+  <rect x="548" y="138" width="178" height="106" rx="10" fill="#e8f6ec" stroke="#1a7f43" stroke-width="1.5"/>
+  <text x="637" y="176" text-anchor="middle" font-size="14" font-weight="600" fill="#1b1c1c">Zone Policy Guard</text>
+  <text x="637" y="198" text-anchor="middle" font-size="12" fill="#5d605f">Enforces ACL pre-cache</text>
+  <text x="637" y="216" text-anchor="middle" font-size="11" fill="#1a7f43">Keyed by (tenant, zone)</text>
+
+  <rect x="780" y="138" width="128" height="106" rx="10" fill="#fdf3df" stroke="#9a5b00" stroke-width="1.5"/>
+  <text x="844" y="176" text-anchor="middle" font-size="14" font-weight="600" fill="#1b1c1c">Audit Log</text>
+  <text x="844" y="198" text-anchor="middle" font-size="12" fill="#5d605f">Append-only</text>
+  <text x="844" y="216" text-anchor="middle" font-size="11" fill="#9a5b00">No raw PII</text>
+
+  <!-- Data layer -->
+  <rect x="296" y="308" width="430" height="120" rx="10" fill="#fafaf8" stroke="#c7c7c0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="316" y="334" font-size="12" font-weight="600" fill="#5d605f">ON-PREMISE STORAGE ZONES</text>
+  <rect x="316" y="350" width="122" height="58" rx="8" fill="#ffffff" stroke="#e2e2dd"/>
+  <text x="377" y="376" text-anchor="middle" font-size="13" font-weight="600" fill="#1b1c1c">Zone: Public</text>
+  <text x="377" y="394" text-anchor="middle" font-size="11" fill="#5d605f">18,400 chunks</text>
+  <rect x="450" y="350" width="122" height="58" rx="8" fill="#ffffff" stroke="#e2e2dd"/>
+  <text x="511" y="376" text-anchor="middle" font-size="13" font-weight="600" fill="#1b1c1c">Zone: Eng</text>
+  <text x="511" y="394" text-anchor="middle" font-size="11" fill="#5d605f">24,900 chunks</text>
+  <rect x="584" y="350" width="122" height="58" rx="8" fill="#ffffff" stroke="#e2e2dd"/>
+  <text x="645" y="376" text-anchor="middle" font-size="13" font-weight="600" fill="#1b1c1c">Zone: Legal</text>
+  <text x="645" y="394" text-anchor="middle" font-size="11" fill="#5d605f">6,700 chunks</text>
+
+  <!-- Connector -->
+  <rect x="56" y="308" width="176" height="120" rx="10" fill="#f2f2ef" stroke="#c7c7c0" stroke-width="1.5"/>
+  <text x="144" y="356" text-anchor="middle" font-size="14" font-weight="600" fill="#1b1c1c">Document Connector</text>
+  <text x="144" y="378" text-anchor="middle" font-size="12" fill="#5d605f">Chunk + redact + tag zone</text>
+  <text x="144" y="398" text-anchor="middle" font-size="11" fill="#5d605f">50k synthetic corpus</text>
+
+  <!-- Arrows -->
+  <line x1="232" y1="191" x2="296" y2="191" stroke="#1b1c1c" stroke-width="2"/>
+  <polygon points="296,191 286,186 286,196" fill="#1b1c1c"/>
+  <line x1="484" y1="191" x2="548" y2="191" stroke="#1b1c1c" stroke-width="2"/>
+  <polygon points="548,191 538,186 538,196" fill="#1b1c1c"/>
+  <line x1="726" y1="191" x2="780" y2="191" stroke="#9a5b00" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="780,191 771,186 771,196" fill="#9a5b00"/>
+  <line x1="637" y1="244" x2="637" y2="308" stroke="#1a7f43" stroke-width="2"/>
+  <polygon points="637,308 632,298 642,298" fill="#1a7f43"/>
+  <line x1="232" y1="368" x2="296" y2="368" stroke="#5d605f" stroke-width="2"/>
+  <polygon points="296,368 286,363 286,373" fill="#5d605f"/>
+
+  <!-- Footer -->
+  <text x="52" y="482" font-size="12" fill="#5d605f">Verified locally: hybrid BM25 + vector p95 = 142 ms · RBAC integration = 28/28 passed · Staging probe pending</text>
+</svg>

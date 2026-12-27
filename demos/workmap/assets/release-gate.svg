@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="Inter, system-ui, sans-serif">
+  <rect width="960" height="460" fill="#f7f7f4"/>
+  <rect x="24" y="24" width="912" height="412" rx="14" fill="#ffffff" stroke="#e2e2dd" stroke-width="1.5"/>
+  <text x="52" y="64" font-size="22" font-weight="600" fill="#1b1c1c">Release Gate Summary — Beacon v0.4.0 Staging</text>
+  <text x="52" y="88" font-size="13" fill="#5d605f">Synthetic evidence snapshot · 17:15 (+07:00) · Waiting for human sign-off</text>
+
+  <!-- Bars -->
+  <g font-size="13">
+    <text x="52" y="148" font-weight="600" fill="#1b1c1c">Unit &amp; Retrieval Tests (pytest)</text>
+    <rect x="330" y="132" width="440" height="22" rx="6" fill="#e8f6ec"/>
+    <rect x="330" y="132" width="440" height="22" rx="6" fill="#1a7f43"/>
+    <text x="786" y="148" fill="#1a7f43" font-weight="600">64 / 64 passed</text>
+
+    <text x="52" y="198" font-weight="600" fill="#1b1c1c">Zone RBAC Integration Suite</text>
+    <rect x="330" y="182" width="440" height="22" rx="6" fill="#e8f6ec"/>
+    <rect x="330" y="182" width="440" height="22" rx="6" fill="#1a7f43"/>
+    <text x="786" y="198" fill="#1a7f43" font-weight="600">28 / 28 passed</text>
+
+    <text x="52" y="248" font-weight="600" fill="#1b1c1c">MCP JSON-RPC Contract Checks</text>
+    <rect x="330" y="232" width="440" height="22" rx="6" fill="#e8f6ec"/>
+    <rect x="330" y="232" width="374" height="22" rx="6" fill="#1a7f43"/>
+    <text x="786" y="248" fill="#9a5b00" font-weight="600">17 / 20 · rate cap</text>
+
+    <text x="52" y="298" font-weight="600" fill="#1b1c1c">Security Audit Findings Closed</text>
+    <rect x="330" y="282" width="440" height="22" rx="6" fill="#fdf3df"/>
+    <rect x="330" y="282" width="220" height="22" rx="6" fill="#1a7f43"/>
+    <text x="786" y="298" fill="#9a5b00" font-weight="600">3 / 6 closed</text>
+
+    <text x="52" y="348" font-weight="600" fill="#1b1c1c">Staging Cold-Start Probe</text>
+    <rect x="330" y="332" width="440" height="22" rx="6" fill="#f2f2ef" stroke="#c7c7c0" stroke-dasharray="5 3"/>
+    <text x="786" y="348" fill="#5d605f" font-weight="600">Not run yet</text>
+  </g>
+
+  <text x="52" y="400" font-size="12" fill="#5d605f">A green mark appears only where an automated check on record covers the claim.</text>
+</svg>

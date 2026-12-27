@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Inter, system-ui, sans-serif">
+  <rect width="960" height="520" fill="#f7f7f4"/>
+  <rect x="24" y="24" width="912" height="472" rx="14" fill="#ffffff" stroke="#e2e2dd" stroke-width="1.5"/>
+  <text x="52" y="64" font-size="22" font-weight="600" fill="#1b1c1c">Zone Access Matrix — Before &amp; After Fix (A-01)</text>
+  <text x="52" y="88" font-size="13" fill="#5d605f">Blocker caught by Security Auditor at 13:52 · BM25 cache key omitted zone_id</text>
+
+  <!-- Before table -->
+  <text x="52" y="138" font-size="14" font-weight="600" fill="#c0362c">BEFORE · commit 0002 (Cache leak)</text>
+  <rect x="52" y="152" width="410" height="220" rx="10" fill="#fdeeec" stroke="#f7b6ae"/>
+  <text x="74" y="184" font-size="12" font-weight="600" fill="#5d605f">Caller / Target</text>
+  <text x="220" y="184" font-size="12" font-weight="600" fill="#5d605f">Public</text>
+  <text x="305" y="184" font-size="12" font-weight="600" fill="#5d605f">Eng</text>
+  <text x="385" y="184" font-size="12" font-weight="600" fill="#5d605f">Legal</text>
+  <line x1="68" y1="196" x2="444" y2="196" stroke="#f7b6ae"/>
+
+  <text x="74" y="232" font-size="13" fill="#1b1c1c">Public role</text>
+  <text x="220" y="232" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="305" y="232" font-size="13" font-weight="600" fill="#c0362c">LEAK</text>
+  <text x="385" y="232" font-size="13" font-weight="600" fill="#c0362c">LEAK</text>
+
+  <text x="74" y="280" font-size="13" fill="#1b1c1c">Eng role</text>
+  <text x="220" y="280" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="305" y="280" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="385" y="280" font-size="13" font-weight="600" fill="#c0362c">LEAK</text>
+
+  <text x="74" y="328" font-size="13" fill="#1b1c1c">Legal role</text>
+  <text x="220" y="328" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="305" y="328" font-size="13" font-weight="600" fill="#1a7f43">DENY</text>
+  <text x="385" y="328" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+
+  <!-- After table -->
+  <text x="498" y="138" font-size="14" font-weight="600" fill="#1a7f43">AFTER · commit 0005 (28/28 RBAC tests passed)</text>
+  <rect x="498" y="152" width="410" height="220" rx="10" fill="#e8f6ec" stroke="#a3deb4"/>
+  <text x="520" y="184" font-size="12" font-weight="600" fill="#5d605f">Caller / Target</text>
+  <text x="666" y="184" font-size="12" font-weight="600" fill="#5d605f">Public</text>
+  <text x="751" y="184" font-size="12" font-weight="600" fill="#5d605f">Eng</text>
+  <text x="831" y="184" font-size="12" font-weight="600" fill="#5d605f">Legal</text>
+  <line x1="514" y1="196" x2="890" y2="196" stroke="#a3deb4"/>
+
+  <text x="520" y="232" font-size="13" fill="#1b1c1c">Public role</text>
+  <text x="666" y="232" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="751" y="232" font-size="13" font-weight="600" fill="#1a7f43">DENY</text>
+  <text x="831" y="232" font-size="13" font-weight="600" fill="#1a7f43">DENY</text>
+
+  <text x="520" y="280" font-size="13" fill="#1b1c1c">Eng role</text>
+  <text x="666" y="280" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="751" y="280" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="831" y="280" font-size="13" font-weight="600" fill="#1a7f43">DENY</text>
+
+  <text x="520" y="328" font-size="13" fill="#1b1c1c">Legal role</text>
+  <text x="666" y="328" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+  <text x="751" y="328" font-size="13" font-weight="600" fill="#1a7f43">DENY</text>
+  <text x="831" y="328" font-size="13" font-weight="600" fill="#1a7f43">ALLOW</text>
+
+  <rect x="52" y="400" width="856" height="58" rx="8" fill="#f5f5f3"/>
+  <text x="72" y="434" font-size="13" fill="#1b1c1c">Root cause: cache key used sha256(query) instead of sha256(tenant_id, sorted(zones), query). Patched in index/bm25.py.</text>
+</svg>

@@ -1,0 +1,1 @@
+(window.__data=window.__data||{})["detail-docs"]={"st-docs-1":{"input":"Update deploy/RUNBOOK.md with checklist & rollback command","output":"Updated deploy/RUNBOOK.md (+12/-3)"},"st-docs-2":{"input":"docker compose -f deploy/docker-compose.yml config --quiet && ruff check src tests","output":"compose config valid\nAll checks passed!"}};
